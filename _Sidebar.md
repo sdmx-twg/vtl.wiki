@@ -21,7 +21,7 @@
 
 * ### 2025
 
-  - [March](TWG-Session-25-March-2025) (Frankfurt)
+  - [March 25](TWG-Session-25-March-2025) (Frankfurt)
     * [Temporals in VTL](../attachments/2025-03/Temporals%20in%20VTL.pptx)
     * [User defined operators](../attachments/2025-03/User%20defined%20operators.pptx)
     * [Variables and Valuedomains](../attachments/2025-03/VTL%20IM%20Variables%20and%20Valuedomains.pptx)
@@ -29,7 +29,7 @@
     * [Language evolution](../attachments/2025-03/VTL%20TF%20%20meeting%20March%202025%20-%20Session%202%20-%20Language%20evolution.pptx)
     * [Discussion on other topics](../attachments/2025-03/VTL%20TF%20%20meeting%20March%202025%20-%20Session%203%20-%20Discussion%20on%20other%20topics.pptx)
 
-  - [June](Workshop-20-June-2025) (Salamanca)
+  - [June 20](Workshop-20-June-2025) (Salamanca)
     * [Actions from previous meeting](../attachments/2025-06/VTL%20TF%20%20meeting%20June%202025%20-%20Actions%20from%20previous%20meeting.pptx)
     * [Information Model](../attachments/2025-06/VTL%20TF%20%20meeting%20June%202025%20-%20VTL%20Information%20Model.pptx)
 
