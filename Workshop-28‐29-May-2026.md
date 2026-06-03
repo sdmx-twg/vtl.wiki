@@ -1,6 +1,3 @@
-# SDMX VTL TF
-Workshop: 28-29 May 2026
-
 Venue: CASD 
 Polaris 76, avenue Pierre Brossolette 92 240 Malakoff - Paris
 
