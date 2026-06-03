@@ -14,18 +14,36 @@
 ## 📅 Meetings
 
 ### 2023
+
   - [May 26](Workshop-26-May-2023) (Madrid)
   - [December 14](Workshop-14-December-2023) (Paris)
 
 ### 2024
+
   - [May 9](Workshop-9-May-2024) (Salamanca)
   - [November 13](Remote-meeting-13-November-2024) (Online)
 
 ### 2025
+
   - [March](TWG-Session-25-March-2025) (Frankfurt)
+    * [Temporals in VTL](../attachments/2025-03/Temporals%20in%20VTL.pptx)
+    * [User defined operators](../attachments/2025-03/User%20defined%20operators.pptx)
+    * [Variables and Valuedomains](../attachments/2025-03/VTL%20IM%20Variables%20and%20Valuedomains.pptx)
+    * [Other issues](../attachments/2025-03/VTL%20TF%20%20meeting%20March%202025%20-%20Session%201%20-%20Other%20issues.pptx)
+    * [Language evolution](../attachments/2025-03/VTL%20TF%20%20meeting%20March%202025%20-%20Session%202%20-%20Language%20evolution.pptx)
+    * [Discussion on other topics](../attachments/2025-03/VTL%20TF%20%20meeting%20March%202025%20-%20Session%203%20-%20Discussion%20on%20other%20topics.pptx)
+
   - [June](Workshop-20-June-2025) (Salamanca)
+    * [Actions from previous meeting](../attachments/2025-06/VTL%20TF%20%20meeting%20June%202025%20-%20Actions%20from%20previous%20meeting.pptx)
+    * [Information Model](../attachments/2025-06/VTL%20TF%20%20meeting%20June%202025%20-%20VTL%20Information%20Model.pptx)
+
   - [September 30](SDMX-GC-30-September-2025) (Rome)
+    * [User defined operators](../attachments/2025-09/User%20defined%20operators.pptx)
+    * [Actions from previous meeting](../attachments/2025-09/VTL%20TF%20%20meeting%20September%202025%20-%20Actions%20from%20previous%20meeting.pptx)
 
 ### 2026
+
   - [January 30](TWG-Session-30-January-2026) (Rome)
+    * [State of 2.2 version](../attachments/2026-01/VTL%20TF%20%20meeting%20January%202026%20-%20Version%202.2%20situation.pptx)
+
   - [May 28](Workshop-28‐29-May-2026) (Paris)
