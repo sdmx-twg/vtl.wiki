@@ -28,4 +28,4 @@
 
 ### 2026
   - [January](january_30) (Rome)
-  - [June](Agenda) (Paris)
+  - [May](Agenda) (Paris)
