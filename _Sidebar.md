@@ -27,5 +27,5 @@
   - [September 30](September_30) (Rome)
 
 ### 2026
-  - [January](january_30) (Rome)
+  - [January 30](TWG-Session-30-January-2026) (Rome)
   - [May 28](Workshop-28‐29-May-2026) (Paris)
