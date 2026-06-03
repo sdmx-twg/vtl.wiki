@@ -28,4 +28,4 @@
 
 ### 2026
   - [January](january_30) (Rome)
-  - [May](Agenda) (Paris)
+  - [May 28](Workshop_28‐29_May_2026) (Paris)
