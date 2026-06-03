@@ -1,7 +1,3 @@
-# SDMX VTL TF Minutes
-
-Physical Meeting: 26th May 2023 09.00-17.00CET
-
 ## Participants
 
 1.  Angelo Linardi
