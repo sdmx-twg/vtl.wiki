@@ -1,6 +1,3 @@
-# SDMX VTL TF Minutes
-Physical Meeting: 20 June 2025
-
 Venue: c/o Pontificia Universitad Salamanca
 
 ## Agenda
