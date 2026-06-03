@@ -1,5 +1,3 @@
-Physical Meeting: 25 March 2025
-
 Venue: c/o ECB - Japan Center - Taunustor 2, Frankfurt am Main
 
 ## Agenda
