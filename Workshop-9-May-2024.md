@@ -1,6 +1,3 @@
-# SDMX VTL TF Minutes
-Physical Meeting: 9-10th May 2024
-
 Venue: Universidad Pontificia de Salamanca Calle Serranos 2, Salamanca
 
 ## Agenda
