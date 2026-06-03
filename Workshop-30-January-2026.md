@@ -1,6 +1,3 @@
-# SDMX VTL TF Minutes
-Physical Meeting: 30 January 2026
-
 Venue: Food and Agriculture Organization of the United Nations 
 Viale delle Terme di Caracalla, 00153 Roma RM
 
