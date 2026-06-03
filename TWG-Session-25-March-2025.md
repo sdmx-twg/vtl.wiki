@@ -1,5 +1,4 @@
-# SDMX VTL TF Minutes
-Physical Meeting: 25-26th March 2025
+Physical Meeting: 25 March 2025
 
 Venue: c/o ECB - Japan Center - Taunustor 2, Frankfurt am Main
 
