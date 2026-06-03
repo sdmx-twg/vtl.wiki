@@ -1,15 +1,14 @@
 ## 📘 Documentation
 
 - [Home](Home)
-- [Getting Started](Getting-Started)
-- [Installation](Installation)
 
-## 🔍 Guides
+## 🔍 Documentation
 
-- [Validation Rules](Validation-Rules)
-- [Transformations](Transformations)
+
 
 ## 📚 Reference
 
-- [VTL Syntax](VTL-Syntax)
-- [Operators](Operators)
+- [User Manual](https://sdmx-twg.github.io/vtl/v2.2/user_manual/)
+- [Reference Manual](https://sdmx-twg.github.io/vtl/v2.2/reference_manual/)
+
+## 📅 Meetings
