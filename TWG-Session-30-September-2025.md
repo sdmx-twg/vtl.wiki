@@ -1,6 +1,3 @@
-# SDMX VTL TF Minutes
-Physical Meeting: 30 September 2025
-
 Venue: c/o Pontificia Università Gregoriana
 
 ## Agenda
