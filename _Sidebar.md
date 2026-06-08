@@ -43,3 +43,7 @@
     * [State of 2.2 version](../attachments/2026-01/VTL%20TF%20%20meeting%20January%202026%20-%20Version%202.2%20situation.pptx)
 
   - [May 28](Workshop-28‐29-May-2026) (Paris)
+[VTL TF  workshop May 2026 - Version 2.2 situation.pptx](https://github.com/user-attachments/files/28706453/VTL.TF.workshop.May.2026.-.Version.2.2.situation.pptx)
+[VTL TF  workshop May 2026 - Workpackages and housekeeping.pptx](https://github.com/user-attachments/files/28706455/VTL.TF.workshop.May.2026.-.Workpackages.and.housekeeping.pptx)
+[20260528-Making Sense presentation.pdf](https://github.com/user-attachments/files/28706458/20260528-Making.Sense.presentation.pdf)
+[VTL TF  workshop May 2026 - New operators (v. 2.3 ).pptx](https://github.com/user-attachments/files/28706460/VTL.TF.workshop.May.2026.-.New.operators.v.2.3.pptx)
