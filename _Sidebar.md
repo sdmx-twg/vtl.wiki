@@ -46,4 +46,6 @@
     * [VTL TF  workshop May 2026 - Version 2.2 situation.pptx](https://github.com/user-attachments/files/28706453/VTL.TF.workshop.May.2026.-.Version.2.2.situation.pptx)
     * [VTL TF  workshop May 2026 - Workpackages and housekeeping.pptx](https://github.com/user-attachments/files/28706455/VTL.TF.workshop.May.2026.-.Workpackages.and.housekeeping.pptx)
     * [20260528-Making Sense presentation.pdf](https://github.com/user-attachments/files/28706458/20260528-Making.Sense.presentation.pdf)
+    * [vtlengine status VTL TF.pdf](https://github.com/user-attachments/files/28706690/vtlengine.status.VTL.TF.pdf)
     * [VTL TF  workshop May 2026 - New operators (v. 2.3 ).pptx](https://github.com/user-attachments/files/28706460/VTL.TF.workshop.May.2026.-.New.operators.v.2.3.pptx)
+
