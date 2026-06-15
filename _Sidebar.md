@@ -48,4 +48,6 @@
     * [20260528-Making Sense presentation.pdf](https://github.com/user-attachments/files/28706458/20260528-Making.Sense.presentation.pdf)
     * [vtlengine status VTL TF.pdf](https://github.com/user-attachments/files/28706690/vtlengine.status.VTL.TF.pdf)
     * [VTL TF  workshop May 2026 - New operators (v. 2.3 ).pptx](https://github.com/user-attachments/files/28706460/VTL.TF.workshop.May.2026.-.New.operators.v.2.3.pptx)
+    * [2026-05-29 VTL IReF Proposals.pptx](https://github.com/user-attachments/files/28953839/2026-05-29.VTL.IReF.Proposals.pptx)
+
 
