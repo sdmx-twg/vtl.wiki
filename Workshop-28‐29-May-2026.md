@@ -93,7 +93,7 @@ Given the number and the value of the changes and new operators introduced, it h
 **VTL 2.2 version will be frozen at the end of June and will be officially published at the end of September, leaving 3 months for public review**
   
 An open discussion followed this presentation and a number of further updates has been approved (Romain will investigate if a different behaviour is applied by other programming languages):
-1. To avoid backward incompatibility, in the cast matrix the transformation from number to integer will behave in this way ():
+1. To avoid backward incompatibility, in the cast matrix the transformation from number to integer will behave in this way:
    - The resulting number will be the non-decimal part of the input
    - A warning message will be raised to notify the user that the "default" behaviour has been adopted
 2. The result of the stddev_samp operator applied to a dataset with only 1 observation will be *null* and a warning message will be raised
