@@ -11,7 +11,7 @@
 
 * ### 2023
 
-  - [May 26](Workshop-26-May-2023) (Madrid)
+  - [May 26](Workshop-26-May-2023) (Madr
   - [December 14](Workshop-14-December-2023) (Paris)
 
 * ### 2024
@@ -49,5 +49,7 @@
     * [vtlengine status VTL TF.pdf](https://github.com/user-attachments/files/28706690/vtlengine.status.VTL.TF.pdf)
     * [VTL TF  workshop May 2026 - New operators (v. 2.3 ).pptx](https://github.com/user-attachments/files/28706460/VTL.TF.workshop.May.2026.-.New.operators.v.2.3.pptx)
     * [2026-05-29 VTL IReF Proposals.pptx](https://github.com/user-attachments/files/28953839/2026-05-29.VTL.IReF.Proposals.pptx)
+    * [CASD_VTLTASKFORCE_20260528_V0.31.pdf](https://github.com/user-attachments/files/29696880/CASD_VTLTASKFORCE_20260528_V0.31.pdf)
+    * [PRES_VTL_WORKSHOP_20260529_V0.1.pdf](https://github.com/user-attachments/files/29696884/PRES_VTL_WORKSHOP_20260529_V0.1.pdf)
 
 
