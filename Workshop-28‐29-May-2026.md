@@ -29,7 +29,7 @@ Polaris 76, avenue Pierre Brossolette 92 240 Malakoff - Paris
 
 21:00	  Social event (dinner)  
 
-### Day 2 Thursday 29th  May
+### Day 2 Friday 29th  May
 |TIME|TOPIC|PRESENTER
 |----|-----|------|
 |09:00 - 09:15|Welcome coffee|	
@@ -68,7 +68,7 @@ Polaris 76, avenue Pierre Brossolette 92 240 Malakoff - Paris
 20. Tanguy Aubert (remote)
 
 ## Welcome of participants
-A warm welcome has been given to Cédric Hansen, who joined this meeting, and many thanks were givent to Kamel and CASD for
+A warm welcome has been given to Cédric Hansen, who joined this meeting, and many thanks were given to Kamel and CASD for
 having hosted this workshop. Kamel introduced himself and CASD and explained what they do and why they are
 using VTL in their business processes (his presentation is attached).
 Then Thomas gave some information about logistics and organisational topics.
@@ -79,7 +79,7 @@ Angelo went over the topics related to the work done for VTL 2.2 version (see up
 - Documentation-only changes
 - Major changes already merged in 2.2 folder (develop branch):
   - New version of cast matrix
-  - Added partiotion except clause (with all option) in the analytic invocation
+  - Added partition except clause (with all option) in the analytic invocation
   - New join operators
   - Scalar extraction from a data set
   - New DL operator for defining viral propagation
@@ -92,7 +92,7 @@ Given the number and the value of the changes and new operators introduced, it h
 
 **VTL 2.2 version will be frozen at the end of June and will be officially published at the end of September, leaving 3 months for public review**
   
-An open discussion followed this presentation and a number of further updates has been approved (Romain will investigate if a different behaviour is applied by other programming languages):
+An open discussion followed this presentation and a number of further updates have been approved (Romain will investigate if a different behaviour is applied by other programming languages):
 1. To avoid backward incompatibility, in the cast matrix the transformation from number to integer will behave in this way:
    - The resulting number will be the non-decimal part of the input
    - A warning message will be raised to notify the user that the "default" behaviour has been adopted
@@ -105,12 +105,12 @@ An open discussion followed this presentation and a number of further updates ha
    
 ## Open topics: TCK & others
 Nicolas (Making Sense) and Javier (Meaningfuldata) presented their proposals to implement a TCK for VTL (see presentations uploaded).
-The goal is to publish in the VTL gitHub repository an application able to:
+The goal is to publish in the VTL GitHub repository an application able to:
 
 1. Extract, for each operator, the examples from the documentation
 2. Generate TCK files and produce a zip file
 
-The structures of the input/output data will be compliant with the JSON schema published in the gitHub repository and the data will be in csv format.
+The structures of the input/output data will be compliant with the JSON schema published in the GitHub repository and the data will be in csv format.
 
 Every VTL engine should be able to load the produced zip file, load and run all the examples and produce the result of the tests.
 
@@ -129,7 +129,7 @@ An open discussion followed these presentations; these are the decisions that ha
 ## Interaction of VTL TF with other statistical working groups
 Angelo informed that by the end of June there will be a meeting of the Working Group 2 of the ISO Technical Committee 154 of ISO to promote the kick-off of the process for VTL.
 If the proposal will be accepted, an ISO number will be assigned for VTL together with an approval for a Preliminary Work Item to be prepared.
-The official presentation will then scheduled for the Plenary Meeting at the end of August.
+The official presentation will then be scheduled for the Plenary Meeting at the end of August.
 
 Attilio informed that a "VTL white paper" is being prepared within the Working Group for Statistical Information Management of the SEBC by the end of the year.
 The participants are members of 5 National Central Banks: France, Belgium, Croatia, Netherlands, ECB and Banca d'Italia (Angelo and Attilio).
@@ -141,21 +141,18 @@ The document will be pretty short (4 chapters, 20-35 pages maximum) and will con
 
 Drafts of the document will be shared among VTL TF as they will be made available.
 
-Javier informed that the work for aligning VTL with SDMX is in progress; the goal is to update the Section 6 of SDMX (containing the relation vith VTL) by the end of the year, 
+Javier informed that the work for aligning VTL with SDMX is in progress; the goal is to update the Section 6 of SDMX (containing the relation with VTL) by the end of the year, 
 when SDMX 3.2 release will be published. 
 
 ## Current situation and evolution of VTL engines
 Valentino informed that the VTL E&E by Banca d'Italia will be updated to be compliant with VTL 2.2 by the end of the year. Furthermore, Banca d'Italia will actively participate in 
 the VTL TCK implementation.
 
-Javier presented the last evolutions of the Meaningful Data vtl engine. In the back-end moved from pandas to duckdb, resulting in better understanding of VTL internal behaviour 
+Javier presented the last evolutions of the Meaningful Data vtl engine. The back-end has moved from pandas to duckdb, resulting in better understanding of VTL internal behaviour 
 for final users (given the native translation from VTL to SQL), much better performances and enabling to handle big datasets (larger than available memory).
-The alignment with VTL version 2.2 will be completed by the end of June. Finally, SDMX compatibility has been improved, using pysdmx. More information is available in the
-uploaded presentation.
+The alignment with VTL version 2.2 will be completed by the end of June. Finally, SDMX compatibility has been improved, using pysdmx. More information is available in the uploaded presentation.
 
-Nicolas presented the new features of Trevas, first of all the use of Spark 4, resulting in better performances, improved stability and security with reduced infrastructure costs,
-enhanced modularity for API; the release of the new version is expected for the end of June. Then the showed the current TCK used internally by Trevas, which can be used
-as a common basis to implement VTL TCK. More information is available in the uploaded presentation.
+Nicolas presented the new features of Trevas, first of all the use of Spark 4, resulting in better performances, improved stability and security with reduced infrastructure costs, enhanced modularity for API; the release of the new version is expected for the end of June. Then he showed the current TCK used internally by Trevas, which can be used as a common basis to implement VTL TCK. More information is available in the uploaded presentation.
 
 ## Workpackages
 The current workstreams will be deleted.
@@ -171,7 +168,7 @@ These are the 3 groups (in brackets the coordinator):
 Other VTL members are kindly requested to join them on a voluntary basis.
 
 ## GitHub repository housekeeping
-For the housekeeping of the VTL gitHub repository the following activities will be performed:
+For the housekeeping of the VTL GitHub repository the following activities will be performed:
 - Creation of (3) Teams: Banca d'Italia, Making Sense and Meaningfuldata; all the reviews/approvals will be addressed to Teams and not to singular members
 - Automatic merge into the develop branch will be activated once the requested approvals have been collected
 - Move the Meetings folder to the Wiki: the current folder in the develop branch will be used just for draft documents
@@ -183,11 +180,11 @@ For the housekeeping of the VTL gitHub repository the following activities will 
 - Angelo, Valentino and Javier will define the Teams and implement the check mechanism to assign reviews only to Teams
 - Angelo, Valentino and Javier will implement the automatic merge into the develop branch once the needed approvals have been collected
 - Valentino will copy the Meetings folder to Wiki; the current Meeting folder in develop will be used only for drafting documents 
-- Angelo, Valentino and Javier will define the Security role and assign the responsability to Javier
+- Angelo, Valentino and Javier will define the Security role and assign the responsibility to Javier
 - Angelo will define a new folder for Learning/Training material   
 
 ## New operators for v. 2.3
-A Slido live survey has beeen presented with the list of the requests for evolution of current operators and new ones; this is the outcome of the survey, starting 
+A Slido live survey has been presented with the list of the requests for evolution of current operators and new ones; this is the outcome of the survey, starting 
 from the one that received more preferences:
 1. Percentile
 2. Set operators
@@ -201,13 +198,11 @@ Besides this list, also the enabling of expressions in lists (#567) will be impl
 
 ## Feedback from VTL users
 Kamel and Thomas informed that CASD is actively working on VTL, especially trying to "convince" their users to adopt it for their statistical processes.
-They are also working on the transformation of SAS programs to VTL and on the "mapping" betweeen DDI and VTL. 
-Angelo asked Thomas and Kamel to share any material on this topics with VTL TF, even in draft, especially about the second one, 
+They are also working on the transformation of SAS programs to VTL and on the "mapping" between DDI and VTL. 
+Angelo asked Thomas and Kamel to share any material on this topic with VTL TF, even in draft, especially about the second one, 
 since a paragraph of the cited "white paper" about the relation on VTL with DDI is to be written.
 
-Noah presented the current status of the adoption of VTL within the CDM project. Due to cost reductions, at the beginning validations and transformations rules
-will be expressed in SQL, but the adoption of VTL remains a valid option (see upoladed presentation for further details). Angelo replied that Banca d'Italia,
-to perform L2 checks betweeen IREF "core" data and the italian "local data" (Country Specific Requirements), will anyway "translate" all IREF validation and 
+Noah presented the current status of the adoption of VTL within the CDM project. Due to cost reductions, at the beginning validations and transformations rules will be expressed in SQL, but the adoption of VTL remains a valid option (see upoladed presentation for further details). Angelo replied that Banca d'Italia, to perform L2 checks between IREF "core" data and the italian "local data" (Country Specific Requirements), will anyway "translate" all IREF validation and 
 transformation rules in VTL (see below).
 
 Ugo informed that National Bank of Belgium is currently using VTL in some statistical processes and that more extensive use of it is currently planned.
@@ -221,16 +216,16 @@ expressed in natural language to VTL statements, in order to support statistical
 
 ## Tour-de-table on organisational issues
 At the beginning of the section, a Slido was prepared to understand which are the major issues of the VTL TF regarding the organisation.
-The outcome showed that the major issues are related to sponsorship and funding, followed by the need of "attracting" customesrs and institutions and be more visible. 
+The outcome showed that the major issues are related to sponsorship and funding, followed by the need of "attracting" customers and institutions and be more visible. 
 In the different seminars, workgroups and statistical events all VTL TF members are invited to promote the use of VTL by main international bodies. 
 In this sense BIS, UN and Eurostat will be contacted during next SDMX TWG meeting and Expert Workshop.
-VTL members are kindly required to explore if any initiative could be adopted for a broader adoption of VTL in the statitical organisations.
+VTL members are kindly required to explore if any initiative could be adopted for a broader adoption of VTL in the statistical organisations.
 
 ## AOB
 Antonio presented two use cases about the way they are presenting VTL failed checks to the final users and the documentation of the "eval" operator in order to preserve data lineage.
 Angelo will share some information about the "error wrapping" in Banca d'Italia and asked Antonio to draft a proposal for the eval operator.
 
 Javier presented the current version of the document containing the error code structure (to be integrated with the agreed "warnings" to be raised for "casting from number to integer"
-and "stdev_samp with 1 observation"). The document will be uploaded in the VTL gitHub repository and a link to it will be inserted in the Technical Notes document.
+and "stdev_samp with 1 observation"). The document will be uploaded in the VTL GitHub repository and a link to it will be inserted in the Technical Notes document.
 
 The next VTL workshop, to be scheduled in May-June 2027, will be probably hosted by the National Bank of Belgium; Ugo will follow-up about this proposal.
