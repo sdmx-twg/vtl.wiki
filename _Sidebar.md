@@ -11,7 +11,7 @@
 
 * ### 2023
 
-  - [May 26](Workshop-26-May-2023) (Madr
+  - [May 26](Workshop-26-May-2023) (Madrid)
   - [December 14](Workshop-14-December-2023) (Paris)
 
 * ### 2024
